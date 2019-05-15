@@ -24,7 +24,7 @@ Start web server
 ```
 cd ~/heltour
 source env/bin/activate
-gunicorn -b 0.0.0.0:8000 --log-file gunicorn.log --log-level debug --capture-output --reload heltour.wsgi
+gunicorn --bind 0.0.0.0:8000 --timeout 120 --log-file .ignore/gunicorn.log --log-level debug --capture-output --reload heltour.wsgi
 ```
 
 Start celery 
@@ -32,7 +32,7 @@ Start celery
 cd ~/heltour
 source env/bin/activate
 export HELTOUR_ENV=LIVE
-celery -A heltour worker -f celery.log --loglevel=DEBUG -Ofair
+celery -A heltour worker -f .ignore/celery.log --loglevel=DEBUG -Ofair
 ```
 
 Start the api-worker server
