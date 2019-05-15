@@ -39,7 +39,7 @@ Start the api-worker server
 ```
 cd ~/heltour
 source env/bin/activate
-gunicorn --capture-output --error-logfile error-api.log -t 60 -w 1 -b 127.0.0.1:8880  heltour.live_api_wsgi
+gunicorn --capture-output --error-logfile .ignore/error-api.log -t 60 -w 1 -b 127.0.0.1:8880 heltour.live_api_wsgi
 ```
 
 Start chesster
