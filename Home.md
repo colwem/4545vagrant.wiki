@@ -46,3 +46,6 @@ Start chesster
 ```
 cd ~/Chesster
 export 
+```
+
+Slack api tokens come from here https://api.slack.com/custom-integrations/legacy-tokens
