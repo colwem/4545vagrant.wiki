@@ -32,7 +32,7 @@ Start celery
 cd ~/heltour
 source env/bin/activate
 export HELTOUR_ENV=LIVE
-celery -A heltour worker -B -f .ignore/celery.log --loglevel=DEBUG -Ofair
+celery -A heltour worker -B -f .ignore/celery.log --loglevel=DEBUG -Ofair --scheduler django_celery_beat.schedulers:DatabaseScheduler
 ```
 
 Start the api-worker server
