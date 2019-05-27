@@ -49,3 +49,22 @@ export
 ```
 
 Slack api tokens come from here https://api.slack.com/custom-integrations/legacy-tokens
+
+### testing
+
+Basic testing command
+```
+python manage.py test
+```
+Useful to speed up tests
+```
+python manage.py test --keepdb 
+```
+Useful for running a single test 
+```
+python manage.py test heltour.tournament.tests.{filename}.{TestCase}.{test_method}
+```
+More speedup.  Run tests in parallel, probably won't work with DB tests that are modifying the same data.
+```
+python manage.py test --keepdb --parallel
+```
